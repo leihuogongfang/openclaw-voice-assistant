@@ -39,6 +39,9 @@ colorlog>=6.0.0
 fuzzywuzzy>=0.18.0  # Fuzzy string matching for music search
 python-Levenshtein>=0.19.0  # Fast string matching
 
+# TUI (Text User Interface)
+rich>=13.0.0
+
 # OpenClaw Client
 openai>=1.0.0
 elevenlabs>=0.2.0
