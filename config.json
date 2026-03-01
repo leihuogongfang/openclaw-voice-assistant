@@ -13,7 +13,7 @@
     "offline_mode": false
   },
   "music": {
-    "library_path": "/home/pi/Music",
+    "library_path": "/home/john/Music",
     "default_volume": 0.7,
     "scan_interval": 300,
     "supported_formats": [".mp3", ".wav", ".ogg", ".flac"]
