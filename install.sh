@@ -89,15 +89,14 @@ install_system_deps() {
         libfreetype6-dev \
         liblcms2-dev \
         libopenjp2-7 \
-        libtiff5 \
+        libtiff6 \
         libblas-dev \
         liblapack-dev \
         libatlas-base-dev \
         libgfortran5 \
         swig \
         libasound2-dev \
-        arecord \
-        alsamixer \
+        alsa-utils \
         wget \
         git \
         curl
