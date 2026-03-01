@@ -1,0 +1,19 @@
+{
+  "hotwords": [
+    {
+      "keyword": "hey osiris",
+      "keyword_zh": "你好 osiris",
+      "sensitivity": 0.5,
+      "library_path": "resources/porcupine"
+    }
+  ],
+  "audio": {
+    "sample_rate": 16000,
+    "frame_length": 512
+  },
+  "behavior": {
+    "timeout": 30,
+    "cooldown": 5,
+    "continuous_listen": false
+  }
+}
