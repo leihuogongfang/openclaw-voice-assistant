@@ -4,7 +4,6 @@
 # Google Cloud Services (optional, for cloud speech/TTS)
 google-cloud-speech>=2.0.0
 google-cloud-texttospeech>=2.0.0
-google-cloud-speech-recognition>=3.0.0
 
 # Audio Processing
 pygame>=2.0.0
